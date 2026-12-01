@@ -13,6 +13,46 @@
   ],
   "publications": [
     {
+      "id": "paper-graph-grounded-llm-agent",
+      "title": "Graph-grounded LLM Agent for Self-evolving Analog Testbench Generation",
+      "venue": "The Forty-First AAAI Conference on Artificial Intelligence",
+      "abbreviation": "AAAI",
+      "authors": [
+        {
+          "name": "Jiayi Tu",
+          "highlight": true
+        },
+        {
+          "name": "Jindong Tu",
+          "highlight": false
+        },
+        {
+          "name": "Baofu Han",
+          "highlight": false
+        },
+        {
+          "name": "Meng Zhang",
+          "highlight": false
+        },
+        {
+          "name": "Guoqing Li",
+          "highlight": false
+        },
+        {
+          "name": "Zushuai Xie",
+          "highlight": false
+        },
+        {
+          "name": "Tinghuan Chen",
+          "highlight": false
+        }
+      ],
+      "venue_year": 2027,
+      "status": "Accepted, to appear",
+      "selected": true,
+      "bibtex": "@inproceedings{paper-graph-grounded-llm-agent,\n  title = {{Graph-grounded LLM Agent for Self-evolving Analog Testbench Generation}},\n  author = {Jiayi Tu and Jindong Tu and Baofu Han and Meng Zhang and Guoqing Li and Zushuai Xie and Tinghuan Chen},\n  booktitle = {The Forty-First AAAI Conference on Artificial Intelligence},\n  year = {2027},\n  note = {Accepted, to appear},\n}"
+    },
+    {
       "id": "paper-variability-constraint-tuning",
       "title": "Variability-aware Design Constraint Tuning for Reproducible Physical Implementation",
       "venue": "IEEE/ACM Proceedings Design, Automation and Test in Europe",
