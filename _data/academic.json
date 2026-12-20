@@ -85,7 +85,7 @@
       ],
       "venue_year": 2027,
       "status": "Accepted, to appear",
-      "selected": true,
+      "selected": false,
       "bibtex": "@inproceedings{paper-variability-constraint-tuning,\n  title = {{Variability-aware Design Constraint Tuning for Reproducible Physical Implementation}},\n  author = {Jiayi Tu and Baofu Han and Yu Liang and Kunpeng Yan and Meng Zhang and Tinghuan Chen},\n  booktitle = {IEEE/ACM Proceedings Design, Automation and Test in Europe},\n  year = {2027},\n  note = {Accepted, to appear},\n}"
     },
     {
@@ -159,7 +159,7 @@
       "venue_year": 2026,
       "publication_year": 2026,
       "status": "Published",
-      "selected": true,
+      "selected": false,
       "paper_url": "https://ieeexplore.ieee.org/document/11420424",
       "doi": "10.1109/ASP-DAC66049.2026.11420424",
       "doi_url": "https://doi.org/10.1109/ASP-DAC66049.2026.11420424",
