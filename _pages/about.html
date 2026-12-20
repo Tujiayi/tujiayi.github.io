@@ -40,7 +40,7 @@ permalink: /
 
 {% if selected.size > 0 %}
   <section class="academic-section" aria-labelledby="selected-heading">
-    <h2 id="selected-heading">Publications</h2>
+    <h2 id="selected-heading">Selected Publications</h2>
     {% include academic-publications.liquid papers=selected compact=true %}
     <p><a href="{{ '/publications/' | relative_url }}">View all publications</a></p>
   </section>
@@ -71,7 +71,7 @@ permalink: /
 
 {% if academic.honors.size > 0 %}
   <section class="academic-section academic-honors" aria-labelledby="honors-heading">
-    <h2 id="honors-heading">Honors and Awards</h2>
+    <h2 id="honors-heading">Selected Honors and Awards</h2>
     {% if academic.featured_honors.awards.size > 0 %}
       <h3>Awards</h3>
       {% include academic-timeline.liquid rows=academic.featured_honors.awards item_heading="h4" %}
